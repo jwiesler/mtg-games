@@ -63,7 +63,7 @@
     "vite": "latest"
   },
   "optionalDependencies": {
-    "@rollup/rollup-linux-x64-musl": "4.69.0"
+    "@rollup/rollup-linux-x64-musl": "4.70.0"
   },
   "allowScripts": {
     "@prisma/engines@7.10.0": true,
