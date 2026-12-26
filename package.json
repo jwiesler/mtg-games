@@ -28,7 +28,7 @@
     "@emotion/react": "latest",
     "@emotion/server": "latest",
     "@emotion/styled": "latest",
-    "@fontsource/roboto": "^5.3.0",
+    "@fontsource/roboto": "^6.0.0",
     "@mui/icons-material": "=9.6.0",
     "@mui/material": "=9.6.0",
     "@mui/x-charts": "=9.20.0",
